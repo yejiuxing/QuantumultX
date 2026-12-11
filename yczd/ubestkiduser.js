@@ -18,4 +18,4 @@ hostname = aicblhapp.ubestkid.com
 
 *******************************/
 
-var _0x1166=['\x22expireDate\x22:2099'];var _0x307f=function(_0x11668b,_0x307fee){_0x11668b=_0x11668b-0x0;var _0x316b70=_0x1166[_0x11668b];return _0x316b70;};var body=$response['body'];body=body['replace'](/"expireDate":\d+/g,_0x307f('0x0'));$done({'body':body});
+const _0x5788=['parse','expireDate','body','membershipResponse','forEach'];const _0x51bc=function(_0x578864,_0x51bc76){_0x578864=_0x578864-0x0;let _0x401300=_0x5788[_0x578864];return _0x401300;};let obj=JSON[_0x51bc('0x0')]($response[_0x51bc('0x2')]);if(Array['isArray'](obj['membershipResponse'])){obj['membershipResponse'][_0x51bc('0x4')](_0x548620=>{_0x548620['expireDate']=0x833;});}else if(obj[_0x51bc('0x3')]){obj['membershipResponse'][_0x51bc('0x1')]=0x833;}$done({'body':obj});
